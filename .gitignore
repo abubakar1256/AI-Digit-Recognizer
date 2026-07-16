@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+dist/
+__pycache__/
+*.pyc
+backend/model/model.keras
+backend/model/training_artifacts.json
+frontend/.env
+backend/.env
+.DS_Store

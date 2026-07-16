@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/canvas.tsx","./src/components/header.tsx","./src/components/neuralnetwork.tsx","./src/components/predictionpanel.tsx","./src/components/probabilitychart.tsx","./src/hooks/usedebouncedvalue.ts","./src/lib/api.ts","./src/pages/app.tsx"],"version":"5.9.3"}
