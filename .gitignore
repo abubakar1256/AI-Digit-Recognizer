@@ -3,6 +3,7 @@ node_modules/
 dist/
 __pycache__/
 *.pyc
+*.tsbuildinfo
 backend/model/model.keras
 backend/model/training_artifacts.json
 frontend/.env
